@@ -1,0 +1,124 @@
+/* quiz.css */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#start-container,
+#quiz-container,
+#result-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+select {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+#question-text {
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+#answers-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+#answers-container button {
+  background: #eee;
+  border: 2px solid transparent;
+  padding: 12px 15px;
+  font-size: 1rem;
+  text-align: left;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+#answers-container button:hover {
+  background: #ddd;
+}
+
+#answers-container button.selected {
+  background: #007bff;
+  color: white;
+  border-color: #0056b3;
+}
+
+#next-btn,
+#back-btn,
+#start-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 0 5px;
+  transition: background-color 0.3s ease;
+}
+
+#next-btn:disabled,
+#back-btn:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+}
+
+#next-btn:hover:not(:disabled),
+#back-btn:hover:not(:disabled),
+#start-btn:hover {
+  background: #0056b3;
+}
+
+#result-container p {
+  font-size: 1.1rem;
+  margin: 10px 0;
+  font-weight: 500;
+  text-align: center;
+}
+#timer {
+  font-size: 1.2rem;
+  color: #d9534f; /* red-ish color for urgency */
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+

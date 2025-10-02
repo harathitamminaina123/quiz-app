@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="quiz.css" />
+</head>
+<body>
+  <div id="start-container">
+    <h2>Start Quiz</h2>
+    <input type="text" id="name-input" placeholder="Your Name" />
+    <input type="email" id="email-input" placeholder="Your Email" />
+    <select id="category-select"></select>
+    <button id="start-btn">Start Quiz</button>
+  </div>
+
+  <div id="quiz-container" class="hidden">
+    <div id="timer" style="font-weight: bold; margin-bottom: 15px;">Time left: 10s</div>
+    <h2 id="question-text"></h2>
+    <div id="answers-container" class="answers"></div>
+    <div style="text-align: center;">
+      <button id="back-btn">Back</button>
+      <button id="next-btn" disabled>Next</button>
+    </div>
+  </div>
+
+  <div id="result-container" class="hidden">
+    <h2>Quiz Results</h2>
+    <p id="result-name"></p>
+    <p id="result-email"></p>
+    <p id="result-attempted"></p>
+    <p id="result-correct"></p>
+    <p id="result-wrong"></p>
+    <p id="result-score"></p>
+    <div style="text-align: center;">
+      <button onclick="location.reload()">Restart Quiz</button>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
